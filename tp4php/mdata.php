@@ -1,0 +1,17 @@
+<?php
+$mois[]="Janvier";
+$mois[]="Fevrier";
+$mois[]="Mars";
+$mois[]="Avril";
+$mois[]="Mai";
+$mois[]="Juin";
+$mois[]="Juillet";
+$mois[]="Aout";
+$mois[]="Septembre";
+$mois[]="Octobre";
+$mois[]="Novembre";
+$mois[]="Decembre";
+$genre[]="Homme";
+$genre[]="Femme";
+$genre[]="Autre??";
+?>

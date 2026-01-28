@@ -1,0 +1,48 @@
+body{
+    background-color: #ffb3cc;
+}
+#header{
+    background-color: #ffb3b3;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 30px;
+    text-align: center;
+    text-shadow: 0px 0px 2px #ddd;
+    border: 2px outset #111;
+    width: 645px;
+    margin: auto;
+    margin-bottom: 25px;
+}
+#pseudo{
+    margin-right: px;
+}
+.htext{
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+}
+input{
+    font-size: 25px;
+}
+#psswrd{
+    margin-right: 115px;
+}
+.linput{
+    margin-bottom: 15px;
+}
+#label{
+    padding: 20px;
+    width: 700px;
+    margin: auto;
+    background-color: #fb6a6a;
+    border: 2px outset #111;
+    width: 645px;
+    margin: auto;
+}
+#submit{
+    margin-left: 230px;
+}
+#error_not{
+    font-weight: 700;
+    margin: auto;
+    font-style: italic;
+    color: #7e00ff;
+}

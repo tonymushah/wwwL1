@@ -1,0 +1,40 @@
+#header{
+    background-color: beige;
+    border: 3px dotted #000;
+    width: 500px;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 15px;
+}
+body{
+    background-color: #f3d6ef;
+}
+#input{
+    background-color: antiquewhite;
+    margin: auto;
+    border: 2px solid black;
+    width: 600px;
+    padding-top: 5px;
+}
+#ligne{
+    margin-right: 102px;
+    margin-left: 10px;
+}
+#colonne{
+    margin-right: 81px;
+    margin-left: 10px;
+}
+.clrtab{
+    margin-left: 10px;
+}
+input{
+    font-size: medium;
+    margin-bottom: 5px;
+}
+#valider{
+    display: inline;
+    box-shadow: 3px 3px 3px #ddd;
+    text-align: center;
+    font-size: 30px;
+    margin-left: 250px;
+}

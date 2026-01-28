@@ -1,0 +1,44 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: -moz-linear-gradient(top, #cde, #999, #765);
+    background: -o-linear-gradient(top, #cde, #999, #765);
+    background: -webkit-linear-gradient(top, #cde, #999, #765);
+    background: -linear-gradient(to top, #cde, #999, #765);
+    background: -ms-linear-gradient(top, #cde, #999, #765);
+
+
+}
+#titre-nom{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: inline-block;
+    border: 5px solid #555;
+    padding: 15px;
+    background-color: #e23572;
+    margin: 5px 12px 25px 40%;
+    width: auto;
+    text-align: center;
+}
+
+#top-image{
+    width: 250px;
+    margin: 0px 0px 0px 40%;
+    border : 10px solid #999;
+    box-shadow: 5px 0px 2px #555;
+}
+
+.top-inf{
+    background-color: #ffc0f6;
+    border: 3px groove RGB(92, 244 , 252);
+}
+
+#textinfo{
+    padding-left: 25px;
+}
+
+hr{
+    width: 1200px;
+}
+
+.sous-titre1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
